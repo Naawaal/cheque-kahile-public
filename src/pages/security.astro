@@ -1,0 +1,46 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="Security & Privacy Architecture — Cheque Kahile"
+  description="How Cheque Kahile keeps cheque records encrypted locally on your device."
+>
+  <section class="mx-auto max-w-3xl px-6 py-12">
+    <h1 class="text-2xl sm:text-3xl font-bold tracking-tight text-ink">
+      Your cheques stay on your phone
+    </h1>
+    <p class="mt-3 text-base text-ink-secondary leading-relaxed">
+      Cheque Kahile is built as an offline-first register. You do not need an account to scan, save, or get deposit-day alarms.
+    </p>
+
+    <div class="mt-8 bg-surface border border-hairline rounded-[14px] p-6">
+      <h2 class="text-sm font-semibold text-ink">How data moves</h2>
+      <div class="mt-4 grid grid-cols-1 sm:grid-cols-3 gap-4 text-sm">
+        <div class="p-4 rounded-[10px] bg-canvas border border-hairline">
+          <p class="font-semibold text-ink">1. On-device scan</p>
+          <p class="mt-1 text-ink-secondary">Camera frames and text recognition run locally on your phone by default.</p>
+        </div>
+        <div class="p-4 rounded-[10px] bg-canvas border border-hairline">
+          <p class="font-semibold text-ink">2. Encrypted storage</p>
+          <p class="mt-1 text-ink-secondary">Cheque records and audit history are encrypted on-device with keys stored in hardware-backed key storage.</p>
+        </div>
+        <div class="p-4 rounded-[10px] bg-canvas border border-hairline">
+          <p class="font-semibold text-ink">3. Opt-in only sync</p>
+          <p class="mt-1 text-ink-secondary">Nothing leaves your phone unless you explicitly enable cloud fallback OCR or export a backup.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="mt-8 space-y-6 text-sm sm:text-base text-ink-secondary leading-relaxed">
+      <div>
+        <h2 class="text-lg font-semibold text-ink">Key protections</h2>
+        <ul class="mt-2 list-disc pl-5 space-y-1.5">
+          <li>Encrypted local database with automatic OS cloud-backup exclusion for key material.</li>
+          <li>Optional App Lock and one-tap shop-counter amount masking (<code class="px-1 py-0.5 rounded bg-subtle text-ink">Rs. ••••••</code>).</li>
+          <li>Zero ad networks, zero analytics trackers, and zero background contact uploads.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
